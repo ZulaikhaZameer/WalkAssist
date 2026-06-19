@@ -1,0 +1,21 @@
+# Android
+*.iml
+.gradle/
+.idea/
+local.properties
+android-app/.idea/
+android-app/build/
+android-app/captures/
+android-app/.externalNativeBuild/
+android-app/.cxx/
+*.keystore
+*.jks
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.aab
+*.class
